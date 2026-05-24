@@ -1,13 +1,8 @@
-import pandas as pd
-import numpy as np
-import yfinance as yf
+daily_returns = [0.02, -0.01, 0.03, -0.005, 0.015]
 
-print("✅ Python works!")
-print("✅ NumPy version:", np.__version__)
-print("✅ Pandas version:", pd.__version__)
+# Write your list comprehension here
+result = [p*252 for p in daily_returns if p > 0]
 
-# Download stock data
-tcs = yf.download("TCS.NS", period="5d")
 
-print("\nTCS Stock Data:")
-print(tcs)
+# Print result
+print("Annualized positive returns:", result)
